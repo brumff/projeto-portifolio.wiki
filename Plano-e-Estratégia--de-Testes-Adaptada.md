@@ -70,9 +70,9 @@ _Baseado na ISO-29119-3_
 
 ## 4. Missões de Teste Exploratório
 
-## Explore a Funcionalidade de Cadastro de avaliações
-## Com a Heurística de Testes de String com foco em Strings Longas, Caracteres Acentuados e Campos em Branco
-## Para descobrir se  o sistema lida corretamente com entradas inesperadas, garantindo que não ocorram falhas, truncamentos, erros de validação ou comportamentos inesperados.
+Explore a Funcionalidade de Cadastro de avaliações
+Com a Heurística de Testes de String com foco em Strings Longas, Caracteres Acentuados e Campos em Branco
+Para descobrir se  o sistema lida corretamente com entradas inesperadas, garantindo que não ocorram falhas, truncamentos, erros de validação ou comportamentos inesperados.
 
 ## 5. Testes Não-Funcionais
 
