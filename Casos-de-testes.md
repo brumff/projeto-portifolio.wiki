@@ -362,3 +362,5 @@ O usuário está logado e o livro possui avaliações registradas.
 **Pós-Condições:** *(nenhuma)*
 
 ---
+
+> _Material extraído do curso **Liderança em Testes de Software** com Júlio de Lima. Saiba mais em [www.juliodelima.com.br](https://www.juliodelima.com.br)._
