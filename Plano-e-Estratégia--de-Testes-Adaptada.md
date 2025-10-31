@@ -103,3 +103,6 @@ Para descobrir se  o sistema lida corretamente com entradas inesperadas, garanti
 | Avaliação do livro | LocalStorage | Bruna Meira Fernandes    |        |
 
 
+---
+
+> _Material extraído do curso **Liderança em Testes de Software** com Júlio de Lima. Saiba mais em [www.juliodelima.com.br](https://www.juliodelima.com.br)._
