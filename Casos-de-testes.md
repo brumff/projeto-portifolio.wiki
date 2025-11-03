@@ -71,7 +71,7 @@ Nenhum novo registro de usuário deve ser criado.
 ## Caso de Teste 4
 
 **ID:** 4  
-**Título:** Cadastrar usuário com falha informando e-mail no formato inválido 
+**Título:** Cadastrar usuário com falha informando e-mail no formato inválido     
 **Prioridade:** Baixa  
 **Rastreabilidade:** US01  
 **Pré-Condições:**  
