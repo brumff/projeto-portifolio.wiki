@@ -67,9 +67,32 @@ Nenhum novo registro de usuário deve ser criado.
 
 ---
 
+
 ## Caso de Teste 4
 
 **ID:** 4  
+**Título:** Cadastrar usuário com falha informando e-mail no formato inválido 
+**Prioridade:** Baixa  
+**Rastreabilidade:** US01  
+**Pré-Condições:**  
+O e-mail  no formato inválido EX: email.com
+
+**Passos:**
+
+| Passo | Ação | Resultados Esperados |
+|-------|------|----------------------|
+| Passo 1 | Acessar a tela ou endpoint de cadastro de usuário. | Tela de cadastro é apresentada |
+| Passo 2 | Preencho os campos, e-mail com formato inválido | N/A |
+| Passo 3 | Clicar no botão "Cadastrar". | Exibir mensagem de erro informando que o e-mail está no formato inválido. |
+
+**Pós-Condições:**  
+Nenhum novo registro de usuário deve ser criado.
+
+---
+
+## Caso de Teste 5
+
+**ID:** 5  
 **Título:** Realizar login credenciais válidas.  
 **Prioridade:** Baixa  
 **Rastreabilidade:** US02  
@@ -88,9 +111,9 @@ O usuário já está cadastrado no sistema com e-mail e senha válidos.
 
 ---
 
-## Caso de Teste 5
+## Caso de Teste 6
 
-**ID:** 5  
+**ID:** 6  
 **Título:** Realizar login com e-mail e senha não cadastrados no sistema.  
 **Prioridade:** Baixa  
 **Rastreabilidade:** US02  
@@ -109,9 +132,9 @@ O usuário permanece na tela de login.
 
 ---
 
-## Caso de Teste 6
+## Caso de Teste 7
 
-**ID:** 6  
+**ID:** 7  
 **Título:** Tentar realizar login não informando e-mail e senha.  
 **Prioridade:** Baixa  
 **Rastreabilidade:** US02  
@@ -130,9 +153,9 @@ O usuário permanece na tela de login.
 
 ---
 
-## Caso de Teste 7
+## Caso de Teste 8
 
-**ID:** 7  
+**ID:** 8 
 **Título:** Realizar cadastro dos livros preenchendo os campos de cadastro corretamente.  
 **Prioridade:** Baixa  
 **Rastreabilidade:** US03  
@@ -151,9 +174,9 @@ O livro deve estar disponível na listagem do usuário logado.
 
 ---
 
-## Caso de Teste 8
+## Caso de Teste 9
 
-**ID:** 8  
+**ID:** 9  
 **Título:** Realizar cadastro do livro sem estar logado no sistema.  
 **Prioridade:** Baixa  
 **Rastreabilidade:** US03  
@@ -172,9 +195,9 @@ Nenhum livro deve ser registrado.
 
 ---
 
-## Caso de Teste 9
+## Caso de Teste 10
 
-**ID:** 9  
+**ID:** 10  
 **Título:** Tentar realizar o cadastro do livro sem preencher campos.  
 **Prioridade:** Baixa  
 **Rastreabilidade:** US03  
@@ -193,9 +216,9 @@ Nenhum livro deve ser registrado.
 
 ---
 
-## Caso de Teste 10
+## Caso de Teste 11
 
-**ID:** 10  
+**ID:** 11  
 **Título:** Listar livros que o usuário cadastrou.  
 **Prioridade:** Baixa  
 **Rastreabilidade:** US04  
@@ -210,9 +233,9 @@ Nenhum livro deve ser registrado.
 **Pós-Condições:** *(nenhuma)*
 
 ---
-## Caso de Teste 11
+## Caso de Teste 12
 
-**ID:** 11  
+**ID:** 12  
 **Título:** Tentar verificar a listagem sem estar logado.  
 **Prioridade:** Baixa  
 **Rastreabilidade:** US04  
@@ -229,9 +252,9 @@ Nenhuma informação de livros deve ser exibida.
 
 ---
 
-## Caso de Teste 12
+## Caso de Teste 13
 
-**ID:** 12  
+**ID:** 13  
 **Título:** Atualizar status página da leitura com usuário logado.  
 **Prioridade:** Baixa  
 **Rastreabilidade:** US05  
@@ -250,9 +273,9 @@ O status da leitura do livro deve refletir a nova página informada.
 
 ---
 
-## Caso de Teste 13
+## Caso de Teste 14
 
-**ID:** 13  
+**ID:** 14  
 **Título:** Atualizar status página da leitura sem usuário logado.  
 **Prioridade:** Baixa  
 **Rastreabilidade:** US05  
@@ -271,9 +294,9 @@ Nenhuma alteração deve ser feita no status da leitura.
 
 ---
 
-## Caso de Teste 14
+## Caso de Teste 15
 
-**ID:** 14  
+**ID:** 15  
 **Título:** Atualizar status página da leitura sem preencher campos.  
 **Prioridade:** Baixa  
 **Rastreabilidade:** US05  
@@ -292,9 +315,9 @@ Nenhuma alteração deve ser feita no status da leitura.
 
 ---
 
-## Caso de Teste 15
+## Caso de Teste 16
 
-**ID:** 15  
+**ID:** 16  
 **Título:** Consultar status da leitura com usuário logado.  
 **Prioridade:** Baixa  
 **Rastreabilidade:** US06  
@@ -311,9 +334,9 @@ Nenhuma alteração deve ser feita no status da leitura.
 
 ---
 
-## Caso de Teste 16
+## Caso de Teste 17
 
-**ID:** 16  
+**ID:** 17  
 **Título:** Consultar status da leitura sem o usuário logado.  
 **Prioridade:** Baixa  
 **Rastreabilidade:** US06  
@@ -330,9 +353,9 @@ Nenhuma informação deve ser exibida.
 
 ---
 
-## Caso de Teste 17
+## Caso de Teste 18
 
-**ID:** 17  
+**ID:** 18  
 **Título:** Avaliar livro com nota e informar comentário com usuário logado.  
 **Prioridade:** Baixa  
 **Rastreabilidade:** US07  
@@ -351,9 +374,9 @@ A avaliação deve estar associada ao livro e ao usuário.
 
 ---
 
-## Caso de Teste 18
+## Caso de Teste 19
 
-**ID:** 18  
+**ID:** 19  
 **Título:** Avaliar livro com nota e informar comentário sem usuário logado.  
 **Prioridade:** Baixa  
 **Rastreabilidade:** US07  
@@ -372,9 +395,9 @@ A avaliação deve estar associada ao livro e ao usuário.
 
 ---
 
-## Caso de Teste 19
+## Caso de Teste 20
 
-**ID:** 19  
+**ID:** 20  
 **Título:** Avaliar livro com nota e informar comentário com usuário logado sem preencher campos obrigatórios.  
 **Prioridade:** Baixa  
 **Rastreabilidade:** US07  
@@ -393,9 +416,9 @@ A avaliação deve estar associada ao livro e ao usuário.
 
 ---
 
-## Caso de Teste 20
+## Caso de Teste 21
 
-**ID:** 20  
+**ID:** 21  
 **Título:** Visualizar avaliação do livro.  
 **Prioridade:** Baixa  
 **Rastreabilidade:** US08  
