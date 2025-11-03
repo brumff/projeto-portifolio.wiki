@@ -91,7 +91,7 @@ Para descobrir se o sistema lida corretamente com entradas inesperadas, garantin
 
 | Tipo       | Teste                                                                 | Resultado Esperado |
 |------------|-----------------------------------------------------------------------|--------------------|
-| Performance| Simulação de 500 a 1.000 usuários simultâneos para avaliar desempenho e estabilidade do sistema.|                    |
+| Performance| Simulação de 500 a 1.000 usuários simultâneos para avaliar desempenho e estabilidade do sistema.| p(95)<1000, p(99)<2000 e  rate<0.01  |
 
 ## 6. Automação de Testes
 
