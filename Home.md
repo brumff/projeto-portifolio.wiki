@@ -12,6 +12,7 @@ Aqui estão documentadas as principais informações relacionadas à estratégia
 | [Plano e Estratégia de Testes Adaptada](https://github.com/brumff/projeto-portifolio/wiki/Plano-e-Estrat%C3%A9gia--de-Testes-Adaptada) | Detalha a abordagem de testes utilizada, incluindo tipos de testes, ferramentas, responsabilidades e ambiente de execução. |
 | [Casos de Testes](https://github.com/brumff/projeto-portifolio/wiki/Casos-de-testes) | Lista os casos de testes elaborados, cobrindo os principais fluxos e cenários críticos do sistema. |
 | [Regras de Negócio](https://github.com/brumff/projeto-portifolio/wiki/Regras-de-Neg%C3%B3cio) | Define as regras e restrições funcionais que guiam o comportamento da aplicação. |
+| [Bugs (Issues)](https://github.com/brumff/projeto-portifolio/issues) | Registro de bugs identificados durante os testes, com detalhes de priorização, severidade e status de correção. |
 
 ---
 
